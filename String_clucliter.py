@@ -1,4 +1,4 @@
-from string_calculator import Add
-
-def test_empty_string_returns_zero():
-    assert Add("") == 0
+def Add(numbers):
+    if not numbers:
+        return 0
+    return sum(int(x) for x in numbers.split(","))
